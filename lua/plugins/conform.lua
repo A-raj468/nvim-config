@@ -9,6 +9,7 @@ return {
                 lsp_fallback = true,
             },
             formatters_by_ft = {
+                nix = { 'nixfmt' },
                 lua = { 'stylua' },
                 cpp = { 'clang-format' },
                 python = { 'isort', 'black' },
