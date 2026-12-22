@@ -63,6 +63,7 @@ return {
             })
 
             local servers = {
+                nixd = {},
                 stylua = {},
                 lua_ls = {
                     on_init = function(client)
