@@ -12,7 +12,11 @@ return {
                 nix = { 'nixfmt' },
                 lua = { 'stylua' },
                 cpp = { 'clang-format' },
-                python = { 'isort', 'black' },
+                cmake = { 'cmake_format' },
+                python = {
+                    'ruff_format',
+                    'ruff_organize_imports',
+                },
                 markdown = { 'prettierd' },
                 javascript = { 'prettierd' },
                 css = { 'prettierd' },
